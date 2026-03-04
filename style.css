@@ -1,0 +1,100 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+body {
+    background: linear-gradient(135deg, #d8b4fe, #a855f7);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+
+main {
+    background: #ffffff;
+    width: 400px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(128, 0, 128, 0.2);
+}
+
+
+h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #6b21a8;
+}
+
+h3 {
+    text-align: center;
+    margin-bottom: 15px;
+    color: #9333ea;
+}
+
+
+label {
+    font-weight: bold;
+    font-size: 14px;
+    color: #5b21b6;
+}
+
+
+input, select {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 10px;
+    border: 1px solid #d8b4fe;
+    transition: 0.3s;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #9333ea;
+    box-shadow: 0 0 8px rgba(147, 51, 234, 0.4);
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: #9333ea;
+    color: white;
+    border: none;
+    border-radius: 12px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #7e22ce;
+    transform: scale(1.05);
+}
+
+
+#ticket-resultado {
+    margin-top: 20px;
+    padding: 15px;
+    border-radius: 15px;
+    background: #faf5ff;
+    border-left: 6px solid #a855f7;
+}
+
+#ticket-resultado p {
+    margin-bottom: 8px;
+    font-size: 14px;
+}
+
+
+mark {
+    background-color: #e9d5ff;
+    color: #4c1d95;
+    padding: 4px 8px;
+    border-radius: 6px;
+}
